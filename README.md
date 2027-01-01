@@ -2,7 +2,6 @@
 
 [![EPIC Workflows](https://img.shields.io/badge/EPIC--Workflows-epic-green)](https://professional-analytics.github.io/epic/)
 [![Python 3.14](https://img.shields.io/badge/python-3.14%2B-blue?logo=python)](./pyproject.toml)
-[![MIT](https://img.shields.io/badge/license-see%20LICENSE-yellow.svg)](./LICENSE)
 
 > Professional Python project: building and evaluating regression models.
 
@@ -71,10 +70,6 @@ Replace this section with your own results, charts, and discussion.
 
 [docs/index.md](docs/index.md)
 
-## Citation
-
-[CITATION.cff](./CITATION.cff)
-
 ## License
 
-[MIT](./LICENSE)
+[LICENSE](./LICENSE)

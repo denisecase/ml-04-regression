@@ -21,11 +21,8 @@ Terminal command to run this file from the root project folder:
 uv run python -m mlstudio.app_case
 
 OBS:
-  Don't edit this file - it should remain a working example.
-  It is used in each module to test the installation and workflow.
-  You never need to do anything with it, but if would like,
-  you can copy it, rename it, and modify your copy.
-  If you do, include your command to run it in the docstring above and in README.md.
+  This file is used in each module to test the installation and workflow.
+  You never need to do anything with it, but you may change it if you like.
 """
 
 # === Section 1a. DECLARE IMPORTS (BRING IN FREE CODE) ===

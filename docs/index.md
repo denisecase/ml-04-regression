@@ -46,9 +46,12 @@ Describe your custom project and how you made your modeling decisions.
 
 Be specific about what changed from the example project.
 
-### Basis and Data
+Complete the sections that fit this project.
+Leave the others for later.
 
-Describe the dataset, input, or example you started with.
+### Problem and Data
+
+Replace this with your problem, your data, and where it came from.
 
 Include:
 
@@ -57,18 +60,9 @@ Include:
 - Why you chose it, kept it, or changed it
 - Any important limitations or assumptions
 
-### Modeling Approach
-
-Describe the problem type and modeling approach for this project.
-
-Include:
-
-- Is this supervised or unsupervised and how do you know
-- Is this classification, regression, clustering, recommendation, forecasting, or another type of ML task
-- What kind of target works well for this approach
-- Why your selected model or method is appropriate
-
 ### Target
+
+Replace this with what you predict and the type of problem it creates.
 
 Describe the example target variable.
 
@@ -78,15 +72,28 @@ Explain how your target choice changes the modeling approach, interpretation, or
 
 ### Features
 
+Replace this with the features you used and why.
+
 Describe the example features.
 
 Then describe the features you used to predict your target.
 
 Explain what you changed, added, removed, or kept and why.
 
-### Evaluation and Results
+### Model
 
-Describe how you evaluated your model.
+Replace this with your model and why it fits the problem.
+
+Include:
+
+- Is this supervised or unsupervised and how do you know
+- Is this classification, regression, clustering, recommendation, forecasting, or another type of ML task
+- What kind of target works well for this approach
+- Why your selected model or method is appropriate
+
+### Evaluation
+
+Replace this with your scores and what they mean.
 
 Include:
 
@@ -95,9 +102,13 @@ Include:
 - Whether the result was useful, interesting, surprising, or disappointing
 - Any weakness, limitation, or next improvement
 
+### Using the Model
+
+Replace this with how others can use or test the model.
+
 ### Summary
 
-Summarize your custom project.
+Replace this with what you learned. Include an image of your work.
 
 Include:
 
