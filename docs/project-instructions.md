@@ -1,61 +1,36 @@
 # Project Instructions
 
-We follow a common workflow.
-The first few times, it feels like a lot, but it gets better.
+Use with the [EPIC Workflows](https://professional-analytics.github.io/epic/).
 
-## WEDNESDAY: Complete Workflow Phases 1-3
+## Perform a First Technical Modification
 
-Follow
-[⭐ **Workflow: Apply Example**](https://denisecase.github.io/pro-analytics-02/workflow-b-apply-example-project/)
-to complete:
+Copy `notebooks/ml_04_regression.ipynb` and
+rename your copy `notebooks/ml_04_yourname.ipynb`.
+Use your name or any professional alias, in lowercase with underscores.
+For full credit, include it in the name of each code file you create.
 
-1. Phase 1. **Start & Run** - copy the project and confirm it runs
-2. Phase 2. **Change Authorship** - update the project to your name and GitHub account
-3. Phase 3. **Read & Understand** - review the project structure and code
+Make one small change in your copy. Suggestions:
 
-## FRIDAY/SUNDAY: Complete Workflow Phases 4-5
+- Change `FEATURE_COL` to a different numeric column.
+- Change how much data is held out for testing.
+- Change `MAX_SWEEP` and look at the training and test errors.
 
-Continue with the same guide to complete:
+Click **Run All** before you save to GitHub, so your results are included.
+Keep the example files so the original project still runs.
 
-1. Phase 4. **Make a Technical Modification** - make one small,
-   observable, explainable change and keep the project running.
-2. Phase 5. **Apply the Skills to a New Problem** - implement
-   a custom project based on the example; see [your-files.md](your-files.md) for naming.
+## Implement a Custom Project (Using These Techniques)
 
-## Professional Communication
+Choose a dataset and a **numeric** target.
+Train a regression model, evaluate it on test data,
+and explain what the errors mean for your problem.
 
-### Code & Data Files (As Used in This Project)
+Document your work in [docs/index.md](index.md).
 
-- `src/` - modules **named with your alias**
-- `notebooks/` - notebooks **named with your alias**
-- `data/raw/` - source inputs
-- `data/processed/` - processed exports, if any
-- `artifacts/` - database files, logs, reports, or other outputs
+## Communicate Results Professionally
 
-### README.md
+Remove example instructions that no longer apply,
+so the README, docs/, and src/ present **your work**.
 
-Update the **project landing page** to describe your work:
-badges, tagline, project description, run commands, links to key artifacts, any visuals.
+---
 
-### docs/index.md
-
-Your **analytics write-up** - the introduction, data description,
-objective & process, results & insights, future work,
-and the techniques you applied
-(be explicit while in school; later your skills become more implicit).
-
-### GitHub About
-
-Set the **About** section with a link to **your GitHub Pages site**.
-Check the box.
-The workflow includes how to set the repo Pages to GitHub Actions.
-Pushing to GitHub automagically triggers an action to deploy the docs.
-
-## Portfolio Checklist
-
-- [ ] Working project
-- [ ] Meaningful insights with logged results
-- [ ] Understanding of your chosen domain
-- [ ] Accessible narrative
-- [ ] Images, tables, logs, or output conveying your work
-- [ ] GitHub About section linking to your GitHub Pages site
+[◄ Back to Home](index.md)

@@ -33,10 +33,10 @@ OBS:
 import logging
 from typing import Final
 
-from datafun_toolkit.logger import get_logger, log_header
 from matplotlib.axes import Axes
 import matplotlib.pyplot as plt
 import pandas as pd
+from privacy_logger.logger import get_logger, log_header
 import seaborn as sns
 from sklearn.linear_model import LinearRegression
 from sklearn.metrics import mean_absolute_error, r2_score
